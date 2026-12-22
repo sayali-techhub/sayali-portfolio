@@ -38,7 +38,7 @@ export default function Stage() {
     if (!el || !img) return
 
     const mouse = { x: 0, y: 0, sx: 0, sy: 0 }
-    let currentSrc = PHOTOS[0]
+    let currentSrc: string = PHOTOS[0]
 
     const mm = (e: PointerEvent) => {
       mouse.x = e.clientX / window.innerWidth - 0.5

@@ -18,9 +18,9 @@ export const about = {
   manifesto:
     'M.Sc. Computer Science student with strong foundational knowledge in Core Java, Spring Boot, REST APIs, Object-Oriented Programming (OOP), Data Structures & Algorithms (DSA), and SQL. Seeking an entry-level Java Backend Developer or Software Engineer role to build reliable backend applications and contribute to scalable software systems.',
   stats: [
-    { value: 9.45, decimals: 2, suffix: '', label: 'CGPA (Out of 10)' },
-    { value: 2, decimals: 0, suffix: '', label: 'Projects' },
-    { value: 16, decimals: 0, suffix: '', label: 'Technical Skills' },
+    { value: 9.45, decimals: 2, prefix: '', suffix: '', label: 'CGPA (Out of 10)' },
+    { value: 2, decimals: 0, prefix: '', suffix: '', label: 'Projects' },
+    { value: 16, decimals: 0, prefix: '', suffix: '', label: 'Technical Skills' },
   ],
 }
 
